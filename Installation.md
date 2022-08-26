@@ -1,4 +1,4 @@
-You need to decide if you are going to use Redis or MySQL as bridge between the Bungeecord and the Spigot server to transfer the party data. It is recommended to use Redis, but this will require a Redis Server.
+You need to decide if you are going to use Redis or MySQL as bridge between the Bungeecord and the Spigot server to transfer the party data. It is recommended to use Redis, as it much faster and will save performance, but this will require a Redis Server.
 
 ## Using Redis as a bridge
 1. Install [Redis](https://redis.io/download), if you have not done so already ([Linux version](https://redis.io/download), [macOS version](https://gist.github.com/tomysmile/1b8a321e7c58499ef9f9441b2faa0aa8), [Windows version](https://www.youtube.com/watch?v=_nFwPTHOMIY))

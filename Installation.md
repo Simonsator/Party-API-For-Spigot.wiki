@@ -6,6 +6,6 @@ You need to decide if you are going to use Redis or MySQL as a bridge between th
 3. Install the [Spigot Friend API ](https://www.spigotmc.org/resources/spigot-friend-api-for-party-and-friends-for-bungeecord.12597/)into the spigot plugins folder. Restart the server and enter your MySQL database info into the config file plugins/FriendsAPIForPartyAndFriends/config.yml. The MySQL database needs to be the same as on the Bungeecord
 4. Install this plugin into the spigot plugins folder. Restart the server and set "PartyDataTransferMethod" to 'redis' in "plugins\Spigot-Party-API-PAF\config.yml" and enter your Redis information into the config file (by default it should already be correct if your Redis server is running on the same server as the Spigot server). After that, restart once more.
 ## Using MySQL as a bridge
-1. Install the plugin into your Bungeecord/Velocity plugins folder and restart your Bungeecord/Velocity
+1. Install this plugin into your Bungeecord/Velocity plugins folder and restart your Bungeecord/Velocity
 2. Install the [Spigot Friend API ](https://www.spigotmc.org/resources/spigot-friend-api-for-party-and-friends-for-bungeecord.12597/)into the spigot plugins folder. Restart the server and enter your MySQL database info into the config file plugins/FriendsAPIForPartyAndFriends/config.yml. The MySQL database needs to be the same as on the Bungeecord
 3. Install this plugin into the spigot plugins folder. Restart the server and set "PartyDataTransferMethod" to 'mysql' in "plugins\Spigot-Party-API-PAF\config.yml". After that, restart once more.
